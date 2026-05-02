@@ -49,8 +49,7 @@ export function Experience() {
     <section id="experience" className="py-24 bg-background">
       <div className="container mx-auto px-6">
 
-        {/* Heading */}
-        <div className="mb-16 text-center">
+                <div className="mb-16 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
             Experience & <span className="text-primary">Leadership</span>
           </h2>
@@ -59,23 +58,19 @@ export function Experience() {
           </p>
         </div>
 
-        {/* Cards */}
-        <div className="max-w-4xl mx-auto space-y-8">
+                <div className="max-w-4xl mx-auto space-y-8">
           {experiences.map((exp, index) => (
             <Card
               key={index}
               className="relative overflow-hidden group hover:shadow-lg transition-all duration-300"
             >
-              {/* Left Border Accent */}
-              <div className="absolute top-0 left-0 w-1 h-full bg-gray-800 group-hover:bg-primary transition-colors"></div>
+                            <div className="absolute top-0 left-0 w-1 h-full bg-gray-800 group-hover:bg-primary transition-colors"></div>
 
               <div className="ml-4 p-2">
 
-                {/* Top Row */}
-                <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 mb-4">
+                                <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 mb-4">
 
-                  {/* Role + Company */}
-                  <h3 className="text-xl md:text-2xl font-bold text-white flex items-center gap-2">
+                                    <h3 className="text-xl md:text-2xl font-bold text-white flex items-center gap-2">
                     <Briefcase className="text-primary" size={20} />
                     {exp.role}
                     <span className="text-sm text-gray-400 font-normal ml-2">
@@ -83,15 +78,13 @@ export function Experience() {
                     </span>
                   </h3>
 
-                  {/* Date */}
-                  <span className="text-sm font-medium px-3 py-1 bg-primary/10 text-primary rounded-full flex items-center gap-2 w-fit">
+                                    <span className="text-sm font-medium px-3 py-1 bg-primary/10 text-primary rounded-full flex items-center gap-2 w-fit">
                     <Calendar size={14} />
                     {exp.period}
                   </span>
                 </div>
 
-                {/* Highlights */}
-                <ul className="space-y-3">
+                                <ul className="space-y-3">
                   {exp.highlights.map((highlight, idx) => (
                     <li key={idx} className="text-muted flex items-start gap-3">
                       <Users className="text-gray-500 mt-1 flex-shrink-0" size={16} />

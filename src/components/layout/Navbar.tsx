@@ -41,8 +41,7 @@ export function Navbar() {
           Tanishq Farkya
         </Link>
 
-        {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center gap-8">
+                <nav className="hidden md:flex items-center gap-8">
           {navItems.map((item) => (
             <Link
               key={item.name}
@@ -60,8 +59,7 @@ export function Navbar() {
           </Link>
         </nav>
 
-        {/* Mobile Nav Toggle */}
-        <button
+                <button
           className="md:hidden text-white focus:outline-none p-2"
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
           aria-label="Toggle menu"
@@ -70,8 +68,7 @@ export function Navbar() {
         </button>
       </div>
 
-      {/* Mobile Nav Dropdown */}
-      <div
+            <div
         className={cn(
           "md:hidden absolute left-0 right-0 top-20 bg-background/95 backdrop-blur-md border-b border-gray-800 transition-all duration-300 overflow-hidden",
           mobileMenuOpen ? "max-h-[400px] opacity-100" : "max-h-0 opacity-0 border-transparent"

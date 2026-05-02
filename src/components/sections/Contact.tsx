@@ -30,8 +30,7 @@ export function Contact() {
     <section id="contact" className="py-24 bg-[#0d131a]">
       <div className="container mx-auto px-6">
 
-        {/* Heading */}
-        <div className="mb-16 text-center">
+                <div className="mb-16 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
             Let's <span className="text-primary">Connect</span>
           </h2>
@@ -42,8 +41,7 @@ export function Contact() {
 
         <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-5 gap-8">
 
-          {/* Contact Info */}
-          <div className="md:col-span-2 space-y-6">
+                    <div className="md:col-span-2 space-y-6">
             <Card className="h-full flex flex-col justify-center">
               <h3 className="text-2xl font-bold text-white mb-6">
                 Contact Information
@@ -51,8 +49,7 @@ export function Contact() {
 
               <div className="space-y-6">
 
-                {/* Email */}
-                <Link
+                                <Link
                   href="mailto:tanishqfarkya2004@gmail.com"
                   className="flex items-center gap-4 group"
                 >
@@ -67,8 +64,7 @@ export function Contact() {
                   </div>
                 </Link>
 
-                {/* GitHub */}
-                <Link
+                                <Link
                   href="https://github.com/Champvasu"
                   target="_blank"
                   className="flex items-center gap-4 group"
@@ -84,8 +80,7 @@ export function Contact() {
                   </div>
                 </Link>
 
-                {/* LinkedIn */}
-                <Link
+                                <Link
                   href="https://www.linkedin.com/in/tanishq-farkya-a97945290/"
                   target="_blank"
                   className="flex items-center gap-4 group"
@@ -105,13 +100,11 @@ export function Contact() {
             </Card>
           </div>
 
-          {/* Contact Form */}
-          <div className="md:col-span-3">
+                    <div className="md:col-span-3">
             <Card>
               <form onSubmit={handleSubmit} className="space-y-6">
 
-                {/* Name + Email */}
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
 
                   <input
                     type="text"
@@ -133,8 +126,7 @@ export function Contact() {
 
                 </div>
 
-                {/* Subject */}
-                <input
+                                <input
                   type="text"
                   name="subject"
                   aria-label="Subject"
@@ -142,8 +134,7 @@ export function Contact() {
                   className="w-full bg-[#0B0F14] border border-gray-800 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-primary"
                 />
 
-                {/* Message */}
-                <textarea
+                                <textarea
                   name="message"
                   rows={5}
                   required
@@ -152,8 +143,7 @@ export function Contact() {
                   className="w-full bg-[#0B0F14] border border-gray-800 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-primary resize-none"
                 />
 
-                {/* Button */}
-                <div className="flex flex-col gap-2">
+                                <div className="flex flex-col gap-2">
                   <Button type="submit" size="lg" className="w-full group">
                     Send Message
                     <Send className="ml-2 h-4 w-4 group-hover:-translate-y-1 group-hover:translate-x-1 transition-transform" />

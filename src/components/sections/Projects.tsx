@@ -31,8 +31,7 @@ export function Projects() {
     <section id="projects" className="py-24 bg-background">
       <div className="container mx-auto px-6">
 
-        {/* Heading */}
-        <div className="mb-12">
+        <div className="mb-16 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
             Featured <span className="text-primary">Projects</span>
           </h2>
@@ -41,24 +40,20 @@ export function Projects() {
           </p>
         </div>
 
-        {/* Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {projects.map((project, index) => (
             <Card
               key={index}
               className="flex flex-col h-full hover:shadow-lg transition-all duration-300"
             >
-              {/* Title */}
-              <h3 className="text-xl font-bold text-white mb-3">
+              <h3 className="text-xl font-bold text-white mb-3 group-hover:text-primary transition-colors">
                 {project.title}
               </h3>
 
-              {/* Description */}
-              <p className="text-muted flex-grow mb-6">
+              <p className="text-muted mb-6 flex-grow">
                 {project.description}
               </p>
 
-              {/* Tech Stack */}
               <div className="flex flex-wrap gap-2 mb-6">
                 {project.tech.map((tech) => (
                   <span
@@ -70,10 +65,8 @@ export function Projects() {
                 ))}
               </div>
 
-              {/* Links */}
               <div className="flex items-center gap-4 mt-auto pt-4 border-t border-gray-800/50">
 
-                {/* GitHub */}
                 {project.github && (
                   <Link
                     href={project.github}
